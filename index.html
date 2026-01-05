@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mi página web</title>
+  <style>
+    p {
+        font-size: 30px;
+    }
+  body {
+    background-color: #0f172a;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+  }
+
+  h1 {
+    color: #38bdf8;
+  }
+</style>
+</head>
+<meta charset="UTF-8">
+<body>
+  <h1>🎮 Mi primer videojuego</h1>
+  <p>Puntos: <span id="puntos">0</span></p>
+
+  <button onclick="sumarPunto()">¡Click aquí!</button>
+
+  <script>
+    let puntos = 0;
+
+    function sumarPunto() {
+      puntos = puntos + 1;
+      document.getElementById("puntos").textContent = puntos;
+    }
+  </script>
+
+</body>
+<img src="OIP.jpg" alt="Mi imagen" width="300">
+</html>
